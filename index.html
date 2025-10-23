@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vehículos Autónomos: Innovaciones del Futuro</title>
+
+    <style>
+        /* ======== FUENTE Y ESTILOS BÁSICOS ======== */
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Orbitron:wght@600&display=swap');
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Roboto', sans-serif;
+            background: linear-gradient(180deg, #0a0f1f 0%, #1a2238 100%);
+            color: #e0e6f0;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Orbitron', sans-serif;
+            letter-spacing: 1px;
+        }
+
+        /* ======== HEADER Y NAVEGACIÓN ======== */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(10, 15, 31, 0.85);
+            backdrop-filter: blur(10px);
+            color: white;
+            text-align: center;
+            z-index: 1000;
+            transition: background 0.5s ease;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 1.8em;
+            padding-top: 15px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 10px 0;
+            padding: 0;
+        }
+
+        nav ul li {
+            margin: 5px 10px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #e0e6f0;
+            font-weight: bold;
+            padding: 8px 15px;
+            border-radius: 30px;
+            transition: all 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            background-color: #00c2ff;
+            color: #0a0f1f;
+            box-shadow: 0 0 10px #00c2ff;
+        }
+
+        /* ======== SECCIONES ======== */
+        main {
+            margin-top: 120px;
+        }
+
+        .content-section {
+            padding: 60px 10%;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 12px;
+            margin: 40px auto;
+            max-width: 1200px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+            opacity: 0;
+            transform: translateY(40px);
+            animation: fadeUp 1s forwards;
+        }
+
+        @keyframes fadeUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .content-section h2 {
+            color: #00c2ff;
+            border-left: 5px solid #00c2ff;
+            padding-left: 10px;
+        }
+
+        article {
+            margin-top: 25px;
+            background-color: rgba(0, 194, 255, 0.05);
+            padding: 15px 20px;
+            border-left: 3px solid #00c2ff;
+            border-radius: 5px;
+        }
+
+        .img-content {
+            width: 100%;
+            max-width: 700px;
+            display: block;
+            margin: 20px auto;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0, 194, 255, 0.3);
+        }
+
+        ul.tech-list li {
+            margin-bottom: 10px;
+        }
+
+        /* ======== GALERÍA ======== */
+        .galeria-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .galeria-grid img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+
+        .galeria-grid img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px rgba(0, 194, 255, 0.5);
+        }
+
+        .pie-galeria {
+            text-align: center;
+            font-style: italic;
+            color: #ccc;
+            margin-top: 15px;
+        }
+
+        /* ======== FORMULARIO ======== */
+        .contact-form label {
+            display: block;
+            margin-bottom: 5px;
+            color: #00c2ff;
+            font-weight: bold;
+        }
+
+        .contact-form input, 
+        .contact-form textarea {
+            width: 100%;
+            padding: 10px;
+            border-radius: 6px;
+            border: 1px solid #444;
+            background: #0e1323;
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        .btn-submit {
+            background-color: #00c2ff;
+            color: #0a0f1f;
+            font-weight: bold;
+            padding: 10px 25px;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn-submit:hover {
+            background-color: #009edb;
+            box-shadow: 0 0 10px #00c2ff;
+        }
+
+        /* ======== FOOTER ======== */
+        footer {
+            background-color: #0a0f1f;
+            text-align: center;
+            padding: 20px 0;
+            color: #ccc;
+            font-size: 0.9em;
+            border-top: 1px solid #00c2ff;
+            margin-top: 50px;
+        }
+
+        /* ======== RESPONSIVE ======== */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.4em;
+            }
+            nav ul {
+                flex-direction: column;
+            }
+            .content-section {
+                padding: 40px 6%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🚗 Vehículos Autónomos: Innovaciones del Futuro</h1>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#tecnologia">Tecnología</a></li>
+                <li><a href="#infraestructura">Infraestructura</a></li>
+                <li><a href="#sostenibilidad">Sostenibilidad</a></li>
+                <li><a href="#desafios">Desafíos</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- INICIO -->
+        <section id="inicio" class="content-section">
+            <h2>Movilidad Inteligente y Conectada</h2>
+            <p>Los <strong>Vehículos Autónomos (VA)</strong> son la fusión de inteligencia artificial, sensores de última generación e infraestructura conectada. No solo buscan reemplazar al conductor humano, sino transformar la movilidad en un ecosistema sostenible, seguro y colaborativo.</p>
+            <article>
+                <h3>Una Revolución en Marcha</h3>
+                <p>Empresas líderes como Tesla, Waymo y Huawei están desarrollando vehículos que aprenden de cada kilómetro recorrido gracias al <strong>aprendizaje profundo</strong> y los sistemas de simulación avanzada. Se espera que para 2035, más del <strong>40% de los autos nuevos</strong> integren algún grado de autonomía.</p>
+                <img src="imagenes/esquema autonomo.jpg" alt="Esquema de un vehículo autónomo con sensores" class="img-content">
+            </article>
+        </section>
+
+        <!-- TECNOLOGÍA -->
+        <section id="tecnologia" class="content-section">
+            <h2>Inteligencia y Percepción Artificial</h2>
+            <article>
+                <h3>Sensores en Sincronía</h3>
+                <p>El cerebro del vehículo fusiona datos de <strong>Lidar</strong>, <strong>Radar</strong> y <strong>Cámaras</strong> para formar una visión tridimensional del entorno. Esta "percepción digital" es la clave para reaccionar con precisión en tiempo real.</p>
+            </article>
+            <article>
+                <h3>Aprendizaje Profundo y Conducción Predictiva</h3>
+                <p>La conducción autónoma moderna utiliza redes neuronales que predicen la intención de otros conductores, peatones y ciclistas. Esto permite al VA anticiparse a eventos potencialmente peligrosos y tomar decisiones seguras de manera autónoma.</p>
+            </article>
+        </section>
+
+        <!-- INFRAESTRUCTURA -->
+        <section id="infraestructura" class="content-section">
+            <h2>Infraestructura Conectada (V2X + IoT)</h2>
+            <p>Los vehículos del futuro se comunican entre sí y con la ciudad gracias al <strong>Internet de las Cosas (IoT)</strong>. Los semáforos inteligentes, sensores de tráfico y centros urbanos conectados crearán un flujo continuo y eficiente.</p>
+            <article>
+                <h3>V2X: Comunicación Total</h3>
+                <p>Desde la coordinación de cruces sin semáforos hasta alertas automáticas en tiempo real, la tecnología V2X será el "idioma universal" del tráfico inteligente.</p>
+            </article>
+            <article>
+                <h3>Redes 5G y Computación en la Nube</h3>
+                <p>El 5G reduce la latencia y permite que los autos se conecten con la nube para compartir datos, recibir actualizaciones y mejorar colectivamente. Cada vehículo se convierte en un nodo de una red global de aprendizaje.</p>
+            </article>
+        </section>
+
+        <!-- SOSTENIBILIDAD -->
+        <section id="sostenibilidad" class="content-section">
+            <h2>Sostenibilidad y Futuro Verde</h2>
+            <p>La autonomía no solo busca comodidad, sino también sostenibilidad. La mayoría de los vehículos autónomos serán <strong>eléctricos</strong> y gestionarán la energía mediante sistemas de optimización basados en IA.</p>
+            <article>
+                <h3>Conducción Eficiente y Energía Limpia</h3>
+                <p>Mediante rutas inteligentes, frenado regenerativo y conducción coordinada, los VA podrían reducir hasta un 30% las emisiones globales de CO₂ en áreas urbanas.</p>
+            </article>
+            <article>
+                <h3>Ciudades Inteligentes y Reducción del Tráfico</h3>
+                <p>Con menos autos privados y más transporte compartido autónomo, las ciudades podrán rediseñar sus espacios para peatones y zonas verdes.</p>
+            </article>
+        </section>
+
+        <!-- DESAFÍOS -->
+        <section id="desafios" class="content-section">
+            <h2>Desafíos Éticos, Legales y de Seguridad</h2>
+            <article>
+                <h3>Ética Algorítmica</h3>
+                <p>¿Cómo decidirá un algoritmo ante un dilema moral? Este debate continúa siendo uno de los mayores retos del diseño de IA responsable.</p>
+            </article>
+            <article>
+                <h3>Ciberseguridad en Movimiento</h3>
+                <p>Proteger los sistemas autónomos contra hackeos es tan importante como su seguridad física. Se están desarrollando arquitecturas <strong>ciber-resilientes</strong> y protocolos encriptados para cada vehículo.</p>
+            </article>
+        </section>
+
+        <!-- GALERÍA -->
+        <section id="galeria" class="content-section">
+            <h2>Galería Futurista</h2>
+            <div class="galeria-grid">
+                <img src="imagenes/interior.jpg" alt="Interior futurista de un vehículo autónomo">
+                <img src="imagenes/prototipo.jpg" alt="Prototipo urbano de coche autónomo">
+                <img src="imagenes/coche vista nocturna.jpg" alt="Coche con sensores Lidar activos">
+            </div>
+            <p class="pie-galeria">Una mirada al diseño, innovación y tecnología que impulsan el futuro de la movilidad.</p>
+        </section>
+
+        <!-- CONTACTO -->
+        <section id="contacto" class="content-section">
+            <h2>Contáctanos</h2>
+            <p>Comparte tu opinión o idea sobre cómo los vehículos autónomos pueden mejorar nuestra sociedad.</p>
+            <form class="contact-form">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" required>
+
+                <label for="correo">Correo Electrónico</label>
+                <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
+
+                <label for="comentario">Comentario</label>
+                <textarea id="comentario" name="comentario" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+
+                <button type="submit" class="btn-submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Proyecto de Tecnologías Web Avanzadas</p>
+        <p>Alumno: Jonathan Rafael Carbajal Hernández</p>
+        <p>COMPLEJO EDUCATIVO MARCOS GÓMEZ NÚÑEZ</p>
+    </footer>
+</body>
+</html>
